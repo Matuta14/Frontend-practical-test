@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "username": "jane.smith",
+      "password": "Editor123!",
+      "role": "Editor",
+      "status": "Inactive",
+      "joinDate": "2023-02-20"
+    },
+    {
+      "id": 3,
+      "name": "Bob Johnson",
+      "email": "bob.johnson@example.com",
+      "username": "bob.johnson",
+      "password": "Viewer123!",
+      "role": "Viewer",
+      "status": "Active",
+      "joinDate": "2023-03-10"
+    },
+    {
+      "id": 4,
+      "name": "Alice Williams",
+      "email": "alice.williams@example.com",
+      "username": "alice.williams",
+      "password": "Editor123!",
+      "role": "Editor",
+      "status": "Inactive",
+      "joinDate": "2023-04-05"
+    },
+    {
+      "id": 5,
+      "name": "Charlie Brown",
+      "email": "charlie.brown@example.com",
+      "username": "charlie.brown",
+      "password": "Viewer123!",
+      "role": "Viewer",
+      "status": "Active",
+      "joinDate": "2023-05-12"
+    },
+    {
+      "id": 7,
+      "name": "Edward Miller",
+      "email": "edward.miller@example.com",
+      "username": "edward.miller",
+      "password": "Editor123!",
+      "role": "Editor",
+      "status": "Active",
+      "joinDate": "2023-07-22"
+    },
+    {
+      "id": 8,
+      "name": "Fiona Wilson",
+      "email": "fiona.wilson@example.com",
+      "username": "fiona.wilson",
+      "password": "Viewer123!",
+      "role": "Viewer",
+      "status": "Inactive",
+      "joinDate": "2023-08-30"
+    },
+    {
+      "id": 10,
+      "name": "Hannah Taylor",
+      "email": "hannah.taylor@example.com",
+      "username": "hannah.taylor",
+      "password": "Editor123!",
+      "role": "Editor",
+      "status": "Inactive",
+      "joinDate": "2023-10-08"
+    },
+    {
+      "id": 11,
+      "name": "Michael Chen",
+      "email": "michael.chen@example.com",
+      "username": "michael.chen",
+      "password": "Viewer123!",
+      "role": "Viewer",
+      "status": "Active",
+      "joinDate": "2023-11-15"
+    },
+    {
+      "id": 12,
+      "name": "Sarah Martinez",
+      "email": "sarah.martinez@example.com",
+      "username": "sarah.martinez",
+      "password": "Editor123!",
+      "role": "Editor",
+      "status": "Active",
+      "joinDate": "2023-12-03"
+    },
+    {
+      "id": 13,
+      "name": "David Lee",
+      "email": "david.lee@example.com",
+      "username": "david.lee",
+      "password": "Viewer123!",
+      "role": "Viewer",
+      "status": "Inactive",
+      "joinDate": "2024-01-20"
+    },
+    {
+      "id": 14,
+      "name": "Emma Garcia",
+      "email": "emma.garcia@example.com",
+      "username": "emma.garcia",
+      "password": "Editor123!",
+      "role": "Editor",
+      "status": "Active",
+      "joinDate": "2024-02-14"
+    },
+    {
+      "id": 15,
+      "name": "James Anderson",
+      "email": "james.anderson@example.com",
+      "username": "james.anderson",
+      "password": "Viewer123!",
+      "role": "Viewer",
+      "status": "Active",
+      "joinDate": "2024-03-08"
+    }
+  ]
+}
